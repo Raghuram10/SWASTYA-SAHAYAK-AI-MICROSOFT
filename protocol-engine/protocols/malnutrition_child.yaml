@@ -1,0 +1,23 @@
+# WHO-IMNCI: Severe Acute Malnutrition Screening
+# Source: WHO CMAM Protocol + NHM Nutrition Guidelines 2023
+condition: malnutrition_screening
+version: WHO-CMAM-2023
+patient_age_max_months: 60
+triggers:
+  - symptom: visible_wasting
+    required: false
+    weight: 3.0
+  - symptom: bilateral_edema
+    required: false
+    weight: 3.5
+  - symptom: unable_to_feed
+    required: false
+    weight: 2.5
+risk_modifiers:
+  - flag: severe_malnutrition
+    multiplier: 1.3
+thresholds:
+  urgent_referral: 3.0
+  phc_visit: 2.0
+  home_care: 0.0
+rationale: "Visible wasting or bilateral edema in under-5 may indicate severe acute malnutrition requiring urgent nutritional rehabilitation per WHO-CMAM"

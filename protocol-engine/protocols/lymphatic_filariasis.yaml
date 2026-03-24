@@ -1,0 +1,21 @@
+# NVBDCP: Lymphatic Filariasis Assessment
+# Source: National Vector Borne Disease Control Programme (NVBDCP) 2023
+condition: lymphatic_filariasis
+version: NVBDCP-2023
+patient_age_max_months: 0
+triggers:
+  - symptom: limb_swelling
+    required: true
+    weight: 3.0
+  - symptom: fever
+    required: false
+    weight: 1.5
+  - symptom: groin_swelling
+    required: false
+    weight: 2.0
+risk_modifiers: []
+thresholds:
+  urgent_referral: 4.5
+  phc_visit: 2.5
+  home_care: 0.0
+rationale: "Limb swelling with fever or groin swelling may indicate lymphatic filariasis — blood test required per NVBDCP guidelines"

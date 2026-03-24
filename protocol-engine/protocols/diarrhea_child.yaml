@@ -1,0 +1,23 @@
+# WHO-IMNCI: Childhood Diarrhea Assessment
+# Source: WHO Integrated Management of Childhood Illness (IMNCI) 2023
+condition: childhood_diarrhea
+version: WHO-IMNCI-2023
+patient_age_max_months: 60
+triggers:
+  - symptom: diarrhea
+    required: true
+    weight: 2.5
+  - symptom: vomiting
+    required: false
+    weight: 1.5
+  - symptom: fever
+    required: false
+    weight: 1.0
+risk_modifiers:
+  - flag: severe_malnutrition
+    multiplier: 1.5
+thresholds:
+  urgent_referral: 4.0
+  phc_visit: 2.0
+  home_care: 0.0
+rationale: "Diarrhea with vomiting/fever in under-5 requires urgent rehydration per WHO-IMNCI"

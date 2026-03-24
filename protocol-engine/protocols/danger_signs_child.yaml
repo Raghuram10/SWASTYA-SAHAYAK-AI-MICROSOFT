@@ -1,0 +1,21 @@
+# WHO-IMNCI: General Danger Signs in Under-5
+# Source: WHO Integrated Management of Childhood Illness (IMNCI) 2023
+condition: general_danger_signs
+version: WHO-IMNCI-2023
+patient_age_max_months: 60
+triggers:
+  - symptom: convulsions
+    required: false
+    weight: 4.0
+  - symptom: unable_to_feed
+    required: false
+    weight: 3.5
+  - symptom: vomiting
+    required: false
+    weight: 1.5
+risk_modifiers: []
+thresholds:
+  urgent_referral: 3.0
+  phc_visit: 1.5
+  home_care: 0.0
+rationale: "General danger signs in under-5 such as convulsions or inability to feed require immediate referral per WHO-IMNCI"

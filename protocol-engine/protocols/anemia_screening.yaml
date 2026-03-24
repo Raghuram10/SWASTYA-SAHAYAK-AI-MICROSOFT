@@ -1,0 +1,21 @@
+# NHM: Anemia Screening
+# Source: NHM Anemia Mukt Bharat Guidelines 2023
+condition: anemia_screening
+version: NHM-AMB-2023
+patient_age_max_months: 0
+triggers:
+  - symptom: pallor
+    required: true
+    weight: 2.5
+  - symptom: weakness
+    required: false
+    weight: 1.5
+  - symptom: breathlessness
+    required: false
+    weight: 2.0
+risk_modifiers: []
+thresholds:
+  urgent_referral: 5.0
+  phc_visit: 2.5
+  home_care: 0.0
+rationale: "Pallor with weakness or breathlessness may indicate anemia requiring Hb test and iron supplementation per NHM Anemia Mukt Bharat"

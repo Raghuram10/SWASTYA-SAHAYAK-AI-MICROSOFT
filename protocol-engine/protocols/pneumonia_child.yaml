@@ -1,0 +1,23 @@
+# WHO-IMNCI: Childhood Pneumonia Assessment
+# Source: WHO Integrated Management of Childhood Illness (IMNCI) 2023
+condition: childhood_pneumonia
+version: WHO-IMNCI-2023
+patient_age_max_months: 60
+triggers:
+  - symptom: fast_breathing
+    required: true
+    weight: 3.0
+  - symptom: fever
+    required: false
+    weight: 1.5
+  - symptom: chest_indrawing
+    required: false
+    weight: 2.5
+risk_modifiers:
+  - flag: severe_malnutrition
+    multiplier: 1.5
+thresholds:
+  urgent_referral: 4.5
+  phc_visit: 2.0
+  home_care: 0.0
+rationale: "Fast breathing in under-5 with fever/chest indrawing indicates possible pneumonia per WHO-IMNCI"

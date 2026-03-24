@@ -1,0 +1,21 @@
+# NVBDCP: Suspected Malaria / Fever Assessment
+# Source: National Vector Borne Disease Control Programme (NVBDCP) 2023
+condition: malaria_suspected
+version: NVBDCP-2023
+patient_age_max_months: 0
+triggers:
+  - symptom: fever
+    required: true
+    weight: 2.0
+  - symptom: severe_headache
+    required: false
+    weight: 1.5
+  - symptom: vomiting
+    required: false
+    weight: 1.0
+risk_modifiers: []
+thresholds:
+  urgent_referral: 4.0
+  phc_visit: 3.0
+  home_care: 0.0
+rationale: "Fever with headache and vomiting may indicate malaria per NVBDCP guidelines — blood test recommended"

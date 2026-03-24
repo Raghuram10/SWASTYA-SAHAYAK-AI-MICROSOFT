@@ -1,0 +1,377 @@
+{
+  "version": "1.0",
+  "compiled_at": "2026-03-24T01:22:20.950300",
+  "conditions": [
+    {
+      "id": "anemia_screening",
+      "condition": "anemia_screening",
+      "version": "NHM-AMB-2023",
+      "patient_age_max_months": 0,
+      "requires_pregnant": false,
+      "triggers": [
+        {
+          "symptom": "pallor",
+          "required": true,
+          "weight": 2.5
+        },
+        {
+          "symptom": "weakness",
+          "required": false,
+          "weight": 1.5
+        },
+        {
+          "symptom": "breathlessness",
+          "required": false,
+          "weight": 2.0
+        }
+      ],
+      "risk_modifiers": [],
+      "thresholds": {
+        "urgent_referral": 5.0,
+        "phc_visit": 2.5,
+        "home_care": 0.0
+      },
+      "rationale": "Pallor with weakness or breathlessness may indicate anemia requiring Hb test and iron supplementation per NHM Anemia Mukt Bharat"
+    },
+    {
+      "id": "bronchitis",
+      "condition": "bronchitis",
+      "version": "doctor-20260324",
+      "patient_age_max_months": 0,
+      "requires_pregnant": false,
+      "triggers": [
+        {
+          "symptom": "severe_cough",
+          "required": true,
+          "weight": 2
+        },
+        {
+          "symptom": "breathing_issues",
+          "required": true,
+          "weight": 2
+        },
+        {
+          "symptom": "fever",
+          "required": false,
+          "weight": 0.5
+        }
+      ],
+      "risk_modifiers": [],
+      "thresholds": {
+        "urgent_referral": 4.5,
+        "phc_visit": 2.0,
+        "home_care": 0.0
+      },
+      "rationale": "severe cough and unable to breathe with multiple attacks of this "
+    },
+    {
+      "id": "general_danger_signs",
+      "condition": "general_danger_signs",
+      "version": "WHO-IMNCI-2023",
+      "patient_age_max_months": 60,
+      "requires_pregnant": false,
+      "triggers": [
+        {
+          "symptom": "convulsions",
+          "required": false,
+          "weight": 4.0
+        },
+        {
+          "symptom": "unable_to_feed",
+          "required": false,
+          "weight": 3.5
+        },
+        {
+          "symptom": "vomiting",
+          "required": false,
+          "weight": 1.5
+        }
+      ],
+      "risk_modifiers": [],
+      "thresholds": {
+        "urgent_referral": 3.0,
+        "phc_visit": 1.5,
+        "home_care": 0.0
+      },
+      "rationale": "General danger signs in under-5 such as convulsions or inability to feed require immediate referral per WHO-IMNCI"
+    },
+    {
+      "id": "childhood_diarrhea",
+      "condition": "childhood_diarrhea",
+      "version": "WHO-IMNCI-2023",
+      "patient_age_max_months": 60,
+      "requires_pregnant": false,
+      "triggers": [
+        {
+          "symptom": "diarrhea",
+          "required": true,
+          "weight": 2.5
+        },
+        {
+          "symptom": "vomiting",
+          "required": false,
+          "weight": 1.5
+        },
+        {
+          "symptom": "fever",
+          "required": false,
+          "weight": 1.0
+        }
+      ],
+      "risk_modifiers": [
+        {
+          "flag": "severe_malnutrition",
+          "multiplier": 1.5
+        }
+      ],
+      "thresholds": {
+        "urgent_referral": 4.0,
+        "phc_visit": 2.0,
+        "home_care": 0.0
+      },
+      "rationale": "Diarrhea with vomiting/fever in under-5 requires urgent rehydration per WHO-IMNCI"
+    },
+    {
+      "id": "lymphatic_filariasis",
+      "condition": "lymphatic_filariasis",
+      "version": "NVBDCP-2023",
+      "patient_age_max_months": 0,
+      "requires_pregnant": false,
+      "triggers": [
+        {
+          "symptom": "limb_swelling",
+          "required": true,
+          "weight": 3.0
+        },
+        {
+          "symptom": "fever",
+          "required": false,
+          "weight": 1.5
+        },
+        {
+          "symptom": "groin_swelling",
+          "required": false,
+          "weight": 2.0
+        }
+      ],
+      "risk_modifiers": [],
+      "thresholds": {
+        "urgent_referral": 4.5,
+        "phc_visit": 2.5,
+        "home_care": 0.0
+      },
+      "rationale": "Limb swelling with fever or groin swelling may indicate lymphatic filariasis \u2014 blood test required per NVBDCP guidelines"
+    },
+    {
+      "id": "malaria_suspected",
+      "condition": "malaria_suspected",
+      "version": "NVBDCP-2023",
+      "patient_age_max_months": 0,
+      "requires_pregnant": false,
+      "triggers": [
+        {
+          "symptom": "fever",
+          "required": true,
+          "weight": 2.0
+        },
+        {
+          "symptom": "severe_headache",
+          "required": false,
+          "weight": 1.5
+        },
+        {
+          "symptom": "vomiting",
+          "required": false,
+          "weight": 1.0
+        }
+      ],
+      "risk_modifiers": [],
+      "thresholds": {
+        "urgent_referral": 4.0,
+        "phc_visit": 3.0,
+        "home_care": 0.0
+      },
+      "rationale": "Fever with headache and vomiting may indicate malaria per NVBDCP guidelines \u2014 blood test recommended"
+    },
+    {
+      "id": "malnutrition_screening",
+      "condition": "malnutrition_screening",
+      "version": "WHO-CMAM-2023",
+      "patient_age_max_months": 60,
+      "requires_pregnant": false,
+      "triggers": [
+        {
+          "symptom": "visible_wasting",
+          "required": false,
+          "weight": 3.0
+        },
+        {
+          "symptom": "bilateral_edema",
+          "required": false,
+          "weight": 3.5
+        },
+        {
+          "symptom": "unable_to_feed",
+          "required": false,
+          "weight": 2.5
+        }
+      ],
+      "risk_modifiers": [
+        {
+          "flag": "severe_malnutrition",
+          "multiplier": 1.3
+        }
+      ],
+      "thresholds": {
+        "urgent_referral": 3.0,
+        "phc_visit": 2.0,
+        "home_care": 0.0
+      },
+      "rationale": "Visible wasting or bilateral edema in under-5 may indicate severe acute malnutrition requiring urgent nutritional rehabilitation per WHO-CMAM"
+    },
+    {
+      "id": "childhood_pneumonia",
+      "condition": "childhood_pneumonia",
+      "version": "WHO-IMNCI-2023",
+      "patient_age_max_months": 60,
+      "requires_pregnant": false,
+      "triggers": [
+        {
+          "symptom": "fast_breathing",
+          "required": true,
+          "weight": 3.0
+        },
+        {
+          "symptom": "fever",
+          "required": false,
+          "weight": 1.5
+        },
+        {
+          "symptom": "chest_indrawing",
+          "required": false,
+          "weight": 2.5
+        }
+      ],
+      "risk_modifiers": [
+        {
+          "flag": "severe_malnutrition",
+          "multiplier": 1.5
+        }
+      ],
+      "thresholds": {
+        "urgent_referral": 4.5,
+        "phc_visit": 2.0,
+        "home_care": 0.0
+      },
+      "rationale": "Fast breathing in under-5 with fever/chest indrawing indicates possible pneumonia per WHO-IMNCI"
+    },
+    {
+      "id": "pregnancy_danger_signs",
+      "condition": "pregnancy_danger_signs",
+      "version": "NHM-2023",
+      "patient_age_max_months": 0,
+      "requires_pregnant": true,
+      "triggers": [
+        {
+          "symptom": "vaginal_bleeding",
+          "required": false,
+          "weight": 4.0
+        },
+        {
+          "symptom": "severe_headache",
+          "required": false,
+          "weight": 2.5
+        },
+        {
+          "symptom": "convulsions",
+          "required": false,
+          "weight": 4.0
+        },
+        {
+          "symptom": "fever",
+          "required": false,
+          "weight": 2.0
+        }
+      ],
+      "risk_modifiers": [],
+      "thresholds": {
+        "urgent_referral": 3.0,
+        "phc_visit": 2.0,
+        "home_care": 0.0
+      },
+      "rationale": "Danger signs in pregnancy including bleeding, severe headache, or convulsions require urgent referral per NHM guidelines"
+    },
+    {
+      "id": "urinary_tract_infection",
+      "condition": "urinary_tract_infection",
+      "version": "NHM-PHC-2023",
+      "patient_age_max_months": 0,
+      "requires_pregnant": false,
+      "triggers": [
+        {
+          "symptom": "painful_urination",
+          "required": true,
+          "weight": 2.5
+        },
+        {
+          "symptom": "fever",
+          "required": false,
+          "weight": 1.5
+        },
+        {
+          "symptom": "abdominal_pain",
+          "required": false,
+          "weight": 1.5
+        },
+        {
+          "symptom": "frequent_urination",
+          "required": false,
+          "weight": 1.0
+        }
+      ],
+      "risk_modifiers": [],
+      "thresholds": {
+        "urgent_referral": 5.0,
+        "phc_visit": 2.5,
+        "home_care": 0.0
+      },
+      "rationale": "Painful urination with fever or abdominal pain may indicate UTI requiring treatment per NHM guidelines"
+    },
+    {
+      "id": "vaginal_discharge",
+      "condition": "vaginal_discharge",
+      "version": "NHM-RH-2023",
+      "patient_age_max_months": 0,
+      "requires_pregnant": false,
+      "triggers": [
+        {
+          "symptom": "abnormal_discharge",
+          "required": true,
+          "weight": 2.5
+        },
+        {
+          "symptom": "fever",
+          "required": false,
+          "weight": 1.5
+        },
+        {
+          "symptom": "abdominal_pain",
+          "required": false,
+          "weight": 2.0
+        },
+        {
+          "symptom": "foul_smell",
+          "required": false,
+          "weight": 1.5
+        }
+      ],
+      "risk_modifiers": [],
+      "thresholds": {
+        "urgent_referral": 5.0,
+        "phc_visit": 2.5,
+        "home_care": 0.0
+      },
+      "rationale": "Abnormal vaginal discharge with fever or pain may indicate infection requiring medical attention per NHM guidelines"
+    }
+  ]
+}

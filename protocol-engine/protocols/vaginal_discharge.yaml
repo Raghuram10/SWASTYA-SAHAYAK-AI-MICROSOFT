@@ -1,0 +1,24 @@
+# NHM: Vaginal Discharge Assessment (Women's Health)
+# Source: NHM Reproductive Health Guidelines 2023
+condition: vaginal_discharge
+version: NHM-RH-2023
+patient_age_max_months: 0
+triggers:
+  - symptom: abnormal_discharge
+    required: true
+    weight: 2.5
+  - symptom: fever
+    required: false
+    weight: 1.5
+  - symptom: abdominal_pain
+    required: false
+    weight: 2.0
+  - symptom: foul_smell
+    required: false
+    weight: 1.5
+risk_modifiers: []
+thresholds:
+  urgent_referral: 5.0
+  phc_visit: 2.5
+  home_care: 0.0
+rationale: "Abnormal vaginal discharge with fever or pain may indicate infection requiring medical attention per NHM guidelines"

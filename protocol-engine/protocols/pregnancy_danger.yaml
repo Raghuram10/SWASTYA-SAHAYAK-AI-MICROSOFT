@@ -1,0 +1,25 @@
+# NHM: Pregnancy Danger Signs Assessment
+# Source: National Health Mission High-Risk Pregnancy Guidelines 2023
+condition: pregnancy_danger_signs
+version: NHM-2023
+patient_age_max_months: 0
+requires_pregnant: true
+triggers:
+  - symptom: vaginal_bleeding
+    required: false
+    weight: 4.0
+  - symptom: severe_headache
+    required: false
+    weight: 2.5
+  - symptom: convulsions
+    required: false
+    weight: 4.0
+  - symptom: fever
+    required: false
+    weight: 2.0
+risk_modifiers: []
+thresholds:
+  urgent_referral: 3.0
+  phc_visit: 2.0
+  home_care: 0.0
+rationale: "Danger signs in pregnancy including bleeding, severe headache, or convulsions require urgent referral per NHM guidelines"

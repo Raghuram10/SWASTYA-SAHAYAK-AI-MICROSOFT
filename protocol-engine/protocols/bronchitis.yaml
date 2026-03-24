@@ -1,0 +1,21 @@
+# Doctor-created protocol: bronchitis
+# Source: Doctor-created
+condition: bronchitis
+version: doctor-20260324
+patient_age_max_months: 0
+triggers:
+  - symptom: severe_cough
+    required: true
+    weight: 2
+  - symptom: breathing_issues
+    required: true
+    weight: 2
+  - symptom: fever
+    required: false
+    weight: 0.5
+risk_modifiers: []
+thresholds:
+  urgent_referral: 4.5
+  phc_visit: 2.0
+  home_care: 0.0
+rationale: "severe cough and unable to breathe with multiple attacks of this "
